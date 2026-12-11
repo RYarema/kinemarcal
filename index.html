@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultorios Kinemarcal | Kinesiología en Montecristo, Córdoba</title>
+  <meta name="description" content="Consultorios Kinemarcal: centro de rehabilitación y salud integral en Montecristo, Córdoba. Kinesiología, fisioterapia, medicina del deporte y más.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Datos estructurados para Google (SEO local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Consultorios Kinemarcal",
+    "description": "Centro de rehabilitación y salud integral",
+    "telephone": "+54 351 866-9591",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Juan B. Schiavoni 116",
+      "addressLocality": "Montecristo",
+      "postalCode": "X5125",
+      "addressRegion": "Córdoba",
+      "addressCountry": "AR"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "09:00",
+      "closes": "12:00"
+    }],
+    "sameAs": ["https://www.instagram.com/kinemarcal/"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== Encabezado ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Kinemarcal - inicio">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34">
+            <circle cx="20" cy="7" r="4" fill="currentColor"/>
+            <path d="M20 13c-4 4-4 8 0 11s4 8 0 12" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M12 16c3 3 13 3 16 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6"/>
+          </svg>
+        </span>
+        <span class="logo__text">KINEMARCAL</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://wa.me/5493515057520?text=Hola%20Kinemarcal%2C%20quisiera%20pedir%20un%20turno" class="btn btn--small btn--wa" target="_blank" rel="noopener">Pedir turno</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Portada ===== -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Consultorio de Rehabilitación</p>
+        <h1 class="hero__title">Consultorios <span>Kinemarcal</span></h1>
+        <p class="hero__subtitle">Centro de rehabilitación y salud integral en Montecristo, Córdoba.</p>
+
+        <div class="hero__status" id="openStatus" aria-live="polite">
+          <span class="dot"></span><span class="hero__status-text">Consultando horario…</span>
+        </div>
+
+        <div class="hero__actions">
+          <a href="https://wa.me/5493515057520?text=Hola%20Kinemarcal%2C%20quisiera%20pedir%20un%20turno" class="btn btn--wa" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            Pedir turno por WhatsApp
+          </a>
+          <a href="tel:+543518669591" class="btn btn--outline">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>
+            Llamar
+          </a>
+        </div>
+
+        <div class="hero__rating" aria-label="Calificación 5 de 5 en Google">
+          <span class="stars">★★★★★</span> 5.0 en Google
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Especialidades ===== -->
+    <!-- NOTA: confirmar con el consultorio el listado definitivo de especialidades -->
+    <section class="section" id="especialidades">
+      <div class="container">
+        <h2 class="section__title">Especialidades y servicios</h2>
+        <p class="section__lead">Un equipo interdisciplinario para acompañarte en tu recuperación y bienestar.</p>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13 4a2 2 0 1 0 0-.01M7 21l3-6 3 2v4M10 15l1-5 4 3 3-1M11 10 8 9l-3 3"/></svg>
+            </div>
+            <h3>Rehabilitación y movimiento</h3>
+            <ul>
+              <li>Kinesiología</li>
+              <li>Fisioterapia</li>
+              <li>Medicina del deporte</li>
+              <li>Taller de flexibilidad</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg>
+            </div>
+            <h3>Salud mental y desarrollo</h3>
+            <ul>
+              <li>Psicología</li>
+              <li>Psicomotricidad</li>
+              <li>Fonoaudiología</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3v6a4 4 0 0 0 8 0V3M10 13v3a5 5 0 0 0 10 0v-2M20 12a2 2 0 1 0 0-.01"/></svg>
+            </div>
+            <h3>Áreas médicas y complementarias</h3>
+            <ul>
+              <li>Traumatología</li>
+              <li>Neurología</li>
+              <li>Pediatría</li>
+              <li>Nutrición</li>
+              <li>Ozonoterapia</li>
+              <li>Plasma rico en plaquetas ozonizado</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Horarios ===== -->
+    <section class="section section--alt" id="horarios">
+      <div class="container horarios">
+        <div>
+          <h2 class="section__title">Horarios de atención</h2>
+          <p class="section__lead">Atención con turno previo. Algunos horarios pueden variar según la especialidad.</p>
+        </div>
+
+        <table class="hours" id="hoursTable">
+          <tbody>
+            <tr data-day="1"><th>Lunes</th><td>9:00 – 12:00</td></tr>
+            <tr data-day="2"><th>Martes</th><td>9:00 – 12:00</td></tr>
+            <tr data-day="3"><th>Miércoles</th><td>9:00 – 12:00</td></tr>
+            <tr data-day="4"><th>Jueves</th><td>9:00 – 12:00</td></tr>
+            <tr data-day="5"><th>Viernes</th><td>9:00 – 12:00</td></tr>
+            <tr data-day="6"><th>Sábado</th><td>9:00 – 12:00</td></tr>
+            <tr data-day="0"><th>Domingo</th><td class="closed">Cerrado</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== Ubicación ===== -->
+    <section class="section" id="ubicacion">
+      <div class="container">
+        <h2 class="section__title">Ubicación</h2>
+        <p class="section__lead">Juan B. Schiavoni 116, X5125 Montecristo, Córdoba — frente a Plaza Parque Norte.</p>
+
+        <div class="map">
+          <iframe
+            title="Mapa de Consultorios Kinemarcal"
+            src="https://www.google.com/maps?q=Consultorios+Kinemarcal,+Juan+B.+Schiavoni+116,+Montecristo,+C%C3%B3rdoba&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+
+        <div class="map__actions">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Juan+B.+Schiavoni+116,+Montecristo,+C%C3%B3rdoba" class="btn btn--primary" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contacto ===== -->
+    <section class="section section--dark" id="contacto">
+      <div class="container">
+        <h2 class="section__title">Contacto</h2>
+        <p class="section__lead">Escribinos o llamanos para coordinar tu turno.</p>
+
+        <div class="contact">
+          <a class="contact__item" href="https://wa.me/5493515057520?text=Hola%20Kinemarcal%2C%20quisiera%20pedir%20un%20turno" target="_blank" rel="noopener">
+            <span class="contact__label">WhatsApp</span>
+            <span class="contact__value">+54 9 351 505-7520</span>
+          </a>
+          <a class="contact__item" href="tel:+543518669591">
+            <span class="contact__label">Teléfono</span>
+            <span class="contact__value">0351 866-9591</span>
+          </a>
+          <a class="contact__item" href="https://www.instagram.com/kinemarcal/" target="_blank" rel="noopener">
+            <span class="contact__label">Instagram</span>
+            <span class="contact__value">@kinemarcal</span>
+          </a>
+          <div class="contact__item">
+            <span class="contact__label">Dirección</span>
+            <span class="contact__value">Juan B. Schiavoni 116, Montecristo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Consultorios Kinemarcal</span>
+      <span>Montecristo, Córdoba</span>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/5493515057520?text=Hola%20Kinemarcal%2C%20quisiera%20pedir%20un%20turno" class="wa-float" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
